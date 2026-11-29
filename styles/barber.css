@@ -1,0 +1,327 @@
+.barber-page {
+  padding-bottom: 0;
+}
+
+.barber-page .section-title {
+  max-width: 1220px;
+  padding: 0 clamp(22px, 4vw, 56px);
+  margin-top: clamp(30px, 4vw, 48px);
+}
+
+.statistics-panel {
+  max-width: 1220px;
+  margin: clamp(26px, 3.2vw, 40px) auto clamp(34px, 4vw, 54px);
+  padding: 0 clamp(22px, 4vw, 56px);
+}
+
+.chart-title {
+  margin-bottom: 18px;
+  font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+  font-weight: 600;
+  text-align: center;
+  color: var(--gold-light);
+}
+
+.line-chart {
+  border: 1px solid var(--line);
+  padding: clamp(14px, 2vw, 26px);
+  background: transparent;
+}
+
+.line-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart-grid {
+  stroke: rgba(176, 141, 87, 0.22);
+  stroke-width: 1;
+}
+
+.chart-axis-line {
+  stroke: var(--gold);
+  stroke-width: 1;
+}
+
+.chart-axis {
+  fill: var(--muted);
+  font-family: var(--font-body);
+  font-size: 11px;
+}
+
+.chart-axis-label {
+  fill: var(--gold-light);
+  font-family: var(--font-display);
+  font-size: 15px;
+  letter-spacing: 0.06em;
+}
+
+.chart-line {
+  fill: none;
+  stroke: var(--gold-light);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.chart-dot {
+  fill: var(--gold-light);
+  stroke: var(--bg);
+  stroke-width: 2;
+}
+
+.barber-info {
+  display: grid;
+  grid-template-columns: minmax(200px, 0.72fr) minmax(0, 1.3fr) minmax(240px, 0.85fr);
+  gap: clamp(26px, 3.4vw, 48px);
+  align-items: start;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 clamp(22px, 4vw, 56px) clamp(40px, 5vw, 66px);
+}
+
+.barber-info-photo {
+  border: 1px solid var(--line-soft);
+  overflow: hidden;
+}
+
+.barber-info-photo img {
+  width: 100%;
+  aspect-ratio: 0.86;
+  object-fit: cover;
+}
+
+.barber-info-body h1 {
+  font-size: clamp(2rem, 3vw, 2.7rem);
+  font-weight: 500;
+}
+
+.barber-info-role {
+  margin-top: 4px;
+  font-size: 1.05rem;
+  color: var(--gold-light);
+}
+
+.barber-facts {
+  display: grid;
+  gap: 7px;
+  margin: 22px 0;
+}
+
+.barber-facts > div {
+  display: grid;
+  grid-template-columns: 128px 1fr;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.barber-facts dt {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  color: var(--gold-light);
+}
+
+.barber-facts dd {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.barber-bio {
+  max-width: 560px;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.barber-service-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 24px;
+}
+
+.barber-service-tags li {
+  display: inline-flex;
+  gap: 8px;
+  padding: 5px 10px;
+  border: 1px solid var(--line-soft);
+  font-size: 0.74rem;
+  color: var(--text);
+}
+
+.barber-service-tags li span {
+  color: var(--gold-light);
+}
+
+.barber-info-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.barber-review {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: clamp(18px, 2.2vw, 26px);
+  border: 1px solid var(--line);
+}
+
+.barber-review-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.barber-review-head h2 {
+  font-size: 1.7rem;
+  font-weight: 500;
+  color: var(--gold-light);
+}
+
+.barber-review-head strong {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--gold-light);
+}
+
+.barber-review-head strong span {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.barber-review-stars {
+  font-size: 1.1rem;
+  letter-spacing: 0.12em;
+  color: var(--gold-light);
+}
+
+.barber-review-stars em {
+  font-style: normal;
+  color: rgba(242, 232, 216, 0.24);
+}
+
+.barber-review-count {
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.barber-review-quote {
+  flex: 1;
+  margin-top: 6px;
+  padding: 18px;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  background: rgba(242, 232, 216, 0.03);
+}
+
+.barber-review-quote p {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--cream);
+}
+
+.barber-review-quote span {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.76rem;
+  color: var(--gold-light);
+}
+
+
+.barber-reviews-list {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 clamp(22px, 4vw, 56px) clamp(46px, 5vw, 70px);
+}
+
+.barber-reviews-list .section-title {
+  margin-bottom: 24px;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid var(--line-soft);
+}
+
+.review-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.review-head > div {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.35;
+}
+
+.review-head strong {
+  font-size: 0.9rem;
+  color: var(--cream);
+}
+
+.review-head span {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.review-stars {
+  margin-left: auto;
+  font-size: 0.86rem;
+  letter-spacing: 0.1em;
+  color: var(--gold-light);
+}
+
+.review-stars em {
+  font-style: normal;
+  color: rgba(242, 232, 216, 0.24);
+}
+
+.review-card > p {
+  font-size: 0.86rem;
+  color: var(--text);
+}
+
+@media (max-width: 1080px) {
+  .barber-info {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  }
+
+  .barber-review {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .barber-info {
+    grid-template-columns: 1fr;
+  }
+
+  .barber-info-photo {
+    max-width: 340px;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .barber-facts > div {
+    grid-template-columns: 108px 1fr;
+  }
+}
